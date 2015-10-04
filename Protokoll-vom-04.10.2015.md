@@ -1,8 +1,8 @@
 # Tagespunkte
-* Besprechnung der Einarbeitungsprojekte
+* Ergebnisse der Einarbeitungsprojekte
 * Verteilung kommender Aufgaben
 
-# Besprechnung der Einarbeitungsprojekte
+# Ergebnisse der Einarbeitungsprojekte
 * Wir werden zur **Anbindung der MySQL-Datenbank** die Bibliothek 'Hibernate' nutzen.
   * Projektseite: http://hibernate.org/orm/
   * Beispielcode: http://www.tutorialspoint.com/hibernate/hibernate_examples.htm
