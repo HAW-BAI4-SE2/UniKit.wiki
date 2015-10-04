@@ -1,1 +1,1 @@
-* Eine Anleitung zur Formatierung von Wiki-Seiten findet ihr hier: [https://github.com/gollum/gollum/wiki](https://github.com/gollum/gollum/wiki)
+* Eine Anleitung zur **Formatierung von Wiki-Seiten** findet ihr hier: [https://github.com/gollum/gollum/wiki](https://github.com/gollum/gollum/wiki)
