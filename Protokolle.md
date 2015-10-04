@@ -1,2 +1,2 @@
 # Protokolle
-* Teamsitzung vom 04.10.2015
+* [Protokoll vom 04.10.2015](https://github.com/HAW-BAI4-SE2/UniKit/wiki/Protokoll_04_10_2015)
