@@ -1,7 +1,5 @@
-# Protokoll vom 04.10.2015
-
-## Tagespunkte
+# Tagespunkte
 * bla
 * bla
 
-## 2. Unterüberschrift
+# 2. Unterüberschrift
