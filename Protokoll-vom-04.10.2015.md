@@ -1,5 +1,7 @@
 # Tagespunkte
-* bla
-* bla
+* Besprechnung der Einarbeitungsprojekte
+* Verteilung kommender Aufgaben
 
-# 2. Unterüberschrift
+# Besprechnung der Einarbeitungsprojekte
+
+# Verteilung kommender Aufgaben
