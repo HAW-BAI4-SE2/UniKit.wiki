@@ -14,3 +14,7 @@
 * **Benennung von Getter-Methoden**
   * Name des Attributes (jedoch erster Buchstabe großgeschrieben) mit Prefix `get`
   * z.B. `public String getStudentNumber();`
+* **Benennung von Setter-Methoden**
+  * Name des Attributes (jedoch erster Buchstabe großgeschrieben) mit Prefix `set`
+  * Übergabeparameter benannt wie das Attribut
+  * z.B. `public void setStudentNumber(String studentNumber);`
