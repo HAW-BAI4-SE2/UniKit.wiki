@@ -12,5 +12,5 @@
   * Camel-Case (erster Buchstabe kleingeschrieben)
   * z.B. `private String studentNumber;`
 * **Benennung von Getter-Methoden**
-  * Name des Attributes (jedoch erster Buchstabe großgeschrieben) mit Prefix _get_
+  * Name des Attributes (jedoch erster Buchstabe großgeschrieben) mit Prefix `get`
   * z.B. `public String getStudentNumber();`
